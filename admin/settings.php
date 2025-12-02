@@ -68,6 +68,29 @@ while ($row = $stmt->fetch()) {
                        class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-primary focus:border-primary sm:text-sm">
             </div>
 
+            <div class="border-t border-gray-200 pt-6">
+                <h3 class="text-lg font-medium text-gray-900 mb-4">Social Media Links</h3>
+                <div class="grid grid-cols-1 gap-6">
+                    <div>
+                        <label for="social_twitter" class="block text-sm font-medium text-gray-700">Twitter URL</label>
+                        <input type="url" name="settings[social_twitter]" id="social_twitter" 
+                               value="<?php echo htmlspecialchars($settings['social_twitter'] ?? ''); ?>"
+                               class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-primary focus:border-primary sm:text-sm">
+                    </div>
+                    <div>
+                        <label for="social_linkedin" class="block text-sm font-medium text-gray-700">LinkedIn URL</label>
+                        <input type="url" name="settings[social_linkedin]" id="social_linkedin" 
+                               value="<?php echo htmlspecialchars($settings['social_linkedin'] ?? ''); ?>"
+                               class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-primary focus:border-primary sm:text-sm">
+                    </div>
+                    <div>
+                        <label for="social_facebook" class="block text-sm font-medium text-gray-700">Facebook URL</label>
+                        <input type="url" name="settings[social_facebook]" id="social_facebook" 
+                               value="<?php echo htmlspecialchars($settings['social_facebook'] ?? ''); ?>"
+                               class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-primary focus:border-primary sm:text-sm">
+                    </div>
+                </div>
+
             <div class="pt-5">
                 <div class="flex justify-end">
                     <button type="submit" class="ml-3 inline-flex justify-center py-2 px-4 border border-transparent shadow-sm text-sm font-medium rounded-md text-white bg-primary hover:bg-orange-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary">
