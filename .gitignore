@@ -1,1 +1,93 @@
+# ========================================
+# SENSITIVE FILES - CREDENTIALS & SECRETS
+# ========================================
+
+# Database configuration files (contain credentials)
+config/db.php
+config/db_web.php
+config/db web.php
+
+# Admin credentials documentation
 admin.md
+
+# Database setup scripts (contain default passwords & schema)
+admin_db_setup.php
+admin_setup.sql
+setup.sql
+
+# ========================================
+# ENVIRONMENT & CONFIG FILES
+# ========================================
+.env
+.env.*
+*.env
+config/*.local.php
+config/*.prod.php
+
+# ========================================
+# MHTML & BROWSER SAVED PAGES
+# ========================================
+*.mhtml
+*.mht
+
+# ========================================
+# IDE & EDITOR FILES
+# ========================================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.project
+.settings/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================================
+# OS-GENERATED FILES
+# ========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ========================================
+# LOGS & TEMP FILES
+# ========================================
+*.log
+*.tmp
+*.bak
+*.cache
+error_log
+php_errors.log
+logs/
+
+# ========================================
+# DEPENDENCY & BUILD DIRECTORIES
+# ========================================
+node_modules/
+vendor/
+bower_components/
+.composer/
+
+# ========================================
+# UPLOADS (user-generated content)
+# ========================================
+# Uncomment if uploads should not be tracked:
+# assets/images/uploads/
+
+# ========================================
+# GEMINI / AI AGENT FILES
+# ========================================
+.gemini/
+.agents/
+.agent/
+_agents/
+_agent/
