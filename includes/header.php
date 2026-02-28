@@ -46,7 +46,7 @@
             <!-- Desktop Nav -->
             <nav class="hidden md:flex space-x-8 items-center">
                 <a href="#" class="text-gray-600 hover:text-primary font-medium transition-colors">Home</a>
-                <a href="#journals" class="text-gray-600 hover:text-primary font-medium transition-colors">Journals</a>
+                <a href="journals.php#journals" class="text-gray-600 hover:text-primary font-medium transition-colors">Journals</a>
                 <a href="#" class="text-gray-600 hover:text-primary font-medium transition-colors">About</a>
                 <a href="#" class="text-gray-600 hover:text-primary font-medium transition-colors">Resources</a>
                 <a href="#" class="bg-primary text-white px-5 py-2.5 rounded-full font-medium hover:bg-orange-600 transition-all shadow-lg shadow-orange-200 transform hover:-translate-y-0.5">
@@ -69,7 +69,7 @@
     <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100">
         <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
             <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50">Home</a>
-            <a href="#journals" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50">Journals</a>
+            <a href="journals.php#journals" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50">Journals</a>
             <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50">About</a>
             <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary hover:bg-gray-50">Resources</a>
             <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-primary hover:bg-gray-50 font-bold">Submit Paper</a>
